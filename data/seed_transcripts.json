@@ -1,0 +1,165 @@
+[
+  {
+    "call_id": "TWH-2026-00147",
+    "call_type": "appointment_scheduling",
+    "duration_seconds": 342,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 4.5,
+    "ground_truth_qa": {
+      "overall_score": 4.2,
+      "reviewer_notes": "Strong greeting and empathy. Minor gap in confirming next steps — rep did not repeat the appointment date back to the patient before closing.",
+      "dimension_scores": {
+        "greeting_identity_verification": 5,
+        "empathy_tone": 5,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 4,
+        "closing_next_steps": 3
+      }
+    },
+    "transcript": [
+      {"timestamp": "00:00:02", "speaker": "rep", "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"},
+      {"timestamp": "00:00:06", "speaker": "patient", "text": "Hi Maria, I need to schedule a follow-up appointment with Dr. Patel. He told me to come back in two weeks."},
+      {"timestamp": "00:00:12", "speaker": "rep", "text": "I'd be happy to help you with that. Before we get started, can I verify your name and date of birth for security purposes?"},
+      {"timestamp": "00:00:17", "speaker": "patient", "text": "Sure, it's James Henderson, date of birth March 15, 1978."},
+      {"timestamp": "00:00:22", "speaker": "rep", "text": "Thank you, James. I've pulled up your chart. I can see Dr. Patel's note here about the follow-up. Let me check his availability for the next two weeks."},
+      {"timestamp": "00:00:35", "speaker": "rep", "text": "I have openings on Tuesday April 8th at 10 AM, or Thursday April 10th at 2:30 PM. Do either of those work for you?"},
+      {"timestamp": "00:00:42", "speaker": "patient", "text": "Tuesday at 10 works great."},
+      {"timestamp": "00:00:45", "speaker": "rep", "text": "Perfect. I've got you down for Tuesday April 8th at 10 AM with Dr. Patel. You'll receive a confirmation text and email shortly. Is there anything else I can help you with?"},
+      {"timestamp": "00:00:55", "speaker": "patient", "text": "No, that's it. Thanks Maria."},
+      {"timestamp": "00:00:57", "speaker": "rep", "text": "You're welcome, James. Have a great day!"}
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00203",
+    "call_type": "insurance_verification",
+    "duration_seconds": 487,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 3.0,
+    "ground_truth_qa": {
+      "overall_score": 2.8,
+      "reviewer_notes": "Rep skipped identity verification entirely. Provided correct insurance info but tone was rushed and dismissive when patient asked clarifying questions. Did not summarize next steps.",
+      "dimension_scores": {
+        "greeting_identity_verification": 2,
+        "empathy_tone": 2,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 2
+      }
+    },
+    "transcript": [
+      {"timestamp": "00:00:03", "speaker": "rep", "text": "Third Way Health, how can I help?"},
+      {"timestamp": "00:00:06", "speaker": "patient", "text": "Hi, I'm calling because I got a bill that says my insurance didn't cover my last visit, but I thought it would be covered."},
+      {"timestamp": "00:00:14", "speaker": "rep", "text": "Okay, what's your name?"},
+      {"timestamp": "00:00:16", "speaker": "patient", "text": "Linda Torres."},
+      {"timestamp": "00:00:18", "speaker": "rep", "text": "Alright, let me pull that up. Yeah, so it looks like your plan changed effective January 1st. Your new plan has a $40 copay for specialist visits, which is what this charge is."},
+      {"timestamp": "00:00:30", "speaker": "patient", "text": "Wait, my plan changed? I didn't know about that. Can you explain what's different now?"},
+      {"timestamp": "00:00:36", "speaker": "rep", "text": "That would be something you'd need to check with your employer or your insurance company directly. We just bill based on what's on file."},
+      {"timestamp": "00:00:44", "speaker": "patient", "text": "But I don't understand why it changed. I've been coming here for years and never had a copay for Dr. Kim."},
+      {"timestamp": "00:00:52", "speaker": "rep", "text": "I understand, but we don't control the insurance plans. The $40 is correct based on your current coverage. You can pay that over the phone now or at your next visit."},
+      {"timestamp": "00:01:02", "speaker": "patient", "text": "I guess I'll pay at my next visit. This is really frustrating."},
+      {"timestamp": "00:01:07", "speaker": "rep", "text": "Okay, noted. Anything else?"},
+      {"timestamp": "00:01:09", "speaker": "patient", "text": "No."},
+      {"timestamp": "00:01:10", "speaker": "rep", "text": "Alright, bye."}
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00289",
+    "call_type": "billing_inquiry",
+    "duration_seconds": 612,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 5.0,
+    "ground_truth_qa": {
+      "overall_score": 4.8,
+      "reviewer_notes": "Excellent call handling. Rep de-escalated an upset patient, explained charges clearly, offered a payment plan proactively, and confirmed everything before closing. Model call for training.",
+      "dimension_scores": {
+        "greeting_identity_verification": 5,
+        "empathy_tone": 5,
+        "accuracy_completeness": 5,
+        "protocol_adherence": 5,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {"timestamp": "00:00:02", "speaker": "rep", "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"},
+      {"timestamp": "00:00:06", "speaker": "patient", "text": "Yeah, I just got a bill for $1,200 and I'm pretty upset. I had no idea my visit was going to cost this much. Nobody told me."},
+      {"timestamp": "00:00:15", "speaker": "rep", "text": "I completely understand how frustrating an unexpected bill can be. I'm sorry you're dealing with this. Let me look into this for you right away. Could I get your name and date of birth so I can pull up your account?"},
+      {"timestamp": "00:00:25", "speaker": "patient", "text": "Robert Chen, July 22, 1985."},
+      {"timestamp": "00:00:30", "speaker": "rep", "text": "Thank you, Robert. I have your account here. I can see the charge from your visit on February 12th. Let me break this down for you so we can understand exactly what's included."},
+      {"timestamp": "00:00:42", "speaker": "rep", "text": "So the total was $1,200, which includes the office visit at $250, lab work at $450, and an imaging study at $500. Your insurance covered $620 of that, leaving a patient responsibility of $580. It looks like the $1,200 figure on your statement is the pre-insurance amount — your actual balance is $580."},
+      {"timestamp": "00:01:05", "speaker": "patient", "text": "Oh — okay, that's different. $580 is still a lot though. Is there any way to set up a payment plan?"},
+      {"timestamp": "00:01:12", "speaker": "rep", "text": "Absolutely. We offer interest-free payment plans. I can split that $580 into four monthly payments of $145, or we can do six payments of about $97. Which would work better for you?"},
+      {"timestamp": "00:01:25", "speaker": "patient", "text": "Six payments would be much more manageable. Let's do that."},
+      {"timestamp": "00:01:29", "speaker": "rep", "text": "Great, I've set that up for you. Your first payment of $96.67 will be due on April 1st, and then on the first of each month after that through September. You'll get an email confirmation with all the details. Would you like me to also set up autopay so you don't have to worry about it?"},
+      {"timestamp": "00:01:48", "speaker": "patient", "text": "Yes, please. And thanks for explaining all that — I feel a lot better now."},
+      {"timestamp": "00:01:53", "speaker": "rep", "text": "I'm glad I could help, Robert. Just to confirm: you're set up for six monthly payments of $96.67 starting April 1st with autopay enabled. You'll get the confirmation email within the hour. Is there anything else I can help with?"},
+      {"timestamp": "00:02:05", "speaker": "patient", "text": "No, that's everything. Thank you, Maria."},
+      {"timestamp": "00:02:08", "speaker": "rep", "text": "You're welcome, Robert. Don't hesitate to call back if any other questions come up. Have a wonderful day!"}
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00315",
+    "call_type": "prescription_refill",
+    "duration_seconds": 298,
+    "rep_id": "REP-0078",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.6,
+      "reviewer_notes": "Identity verification was done correctly. Rep handled the refill request efficiently but missed asking which pharmacy to send the prescription to — had to be corrected by the patient. Closing was adequate.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 3,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {"timestamp": "00:00:02", "speaker": "rep", "text": "Third Way Health, this is Daniel. How can I help you?"},
+      {"timestamp": "00:00:05", "speaker": "patient", "text": "Hi Daniel, I need to get my blood pressure medication refilled. I'm almost out."},
+      {"timestamp": "00:00:10", "speaker": "rep", "text": "Sure, I can help with that. Let me verify your information first. Can I get your full name and date of birth?"},
+      {"timestamp": "00:00:15", "speaker": "patient", "text": "Patricia Nguyen, November 3rd, 1962."},
+      {"timestamp": "00:00:20", "speaker": "rep", "text": "Thank you, Patricia. I can see your prescription for Lisinopril 10mg. It looks like you have two refills remaining. Let me go ahead and send that through."},
+      {"timestamp": "00:00:32", "speaker": "rep", "text": "Alright, I've submitted the refill request. It should be ready within 24 hours."},
+      {"timestamp": "00:00:37", "speaker": "patient", "text": "Wait — which pharmacy did you send it to? I switched to the CVS on Main Street last month."},
+      {"timestamp": "00:00:43", "speaker": "rep", "text": "Oh, I'm sorry about that. I sent it to the Walgreens on Oak Avenue, which is what we have on file. Let me cancel that and resend it to the CVS on Main Street. Can you confirm the address?"},
+      {"timestamp": "00:00:55", "speaker": "patient", "text": "It's 2340 Main Street."},
+      {"timestamp": "00:00:58", "speaker": "rep", "text": "Got it. I've updated your preferred pharmacy and resent the refill to CVS at 2340 Main Street. Should be ready within 24 hours. I'll also update your chart so this doesn't happen next time. Is there anything else?"},
+      {"timestamp": "00:01:12", "speaker": "patient", "text": "No, that's all. Thanks for fixing that."},
+      {"timestamp": "00:01:15", "speaker": "rep", "text": "Of course, Patricia. Sorry again for the mix-up. Have a good evening!"}
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00401",
+    "call_type": "clinical_triage",
+    "duration_seconds": 534,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 2.0,
+    "ground_truth_qa": {
+      "overall_score": 2.2,
+      "reviewer_notes": "Concerning call. Patient described symptoms suggesting possible cardiac issue (chest tightness, shortness of breath). Rep did not follow triage escalation protocol — should have transferred to clinical nurse line immediately. Instead attempted to schedule a routine appointment. Identity verification was done. Closing was abrupt.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 2,
+        "accuracy_completeness": 1,
+        "protocol_adherence": 1,
+        "closing_next_steps": 3
+      }
+    },
+    "transcript": [
+      {"timestamp": "00:00:02", "speaker": "rep", "text": "Third Way Health, this is Kevin. How can I assist you?"},
+      {"timestamp": "00:00:05", "speaker": "patient", "text": "Hi, um, I've been having some chest tightness and I'm a little short of breath. It started yesterday and it's not going away."},
+      {"timestamp": "00:00:14", "speaker": "rep", "text": "I'm sorry to hear that. Let me verify your information. Can I get your name and date of birth?"},
+      {"timestamp": "00:00:19", "speaker": "patient", "text": "Michael Okafor, August 8th, 1955."},
+      {"timestamp": "00:00:24", "speaker": "rep", "text": "Thank you, Michael. So you're having some chest tightness? Let me see when we can get you in to see your doctor."},
+      {"timestamp": "00:00:32", "speaker": "patient", "text": "Is this something I should be worried about? I'm 70 years old and I have a history of high blood pressure."},
+      {"timestamp": "00:00:40", "speaker": "rep", "text": "I'm not a medical professional so I can't really say, but I can get you an appointment. Dr. Ramirez has an opening next Wednesday at 11 AM. Would that work?"},
+      {"timestamp": "00:00:50", "speaker": "patient", "text": "Next Wednesday? That's five days from now. I'm kind of worried about this."},
+      {"timestamp": "00:00:56", "speaker": "rep", "text": "That's the earliest we have. If you feel like it's an emergency, you could always go to the ER."},
+      {"timestamp": "00:01:04", "speaker": "patient", "text": "I don't know if it's an emergency. I just want someone to tell me if I should be worried."},
+      {"timestamp": "00:01:10", "speaker": "rep", "text": "I understand. Unfortunately I can't give medical advice. Would you like me to book the Wednesday appointment?"},
+      {"timestamp": "00:01:17", "speaker": "patient", "text": "I guess so. Yeah, book it."},
+      {"timestamp": "00:01:20", "speaker": "rep", "text": "Done. Wednesday at 11 AM with Dr. Ramirez. You'll get a confirmation. If things get worse, definitely go to the ER. Take care."},
+      {"timestamp": "00:01:30", "speaker": "patient", "text": "Okay... thanks."}
+    ]
+  }
+]
