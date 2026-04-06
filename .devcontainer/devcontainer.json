@@ -19,7 +19,9 @@
         "ms-python.python",
         "ms-python.pylint",
         "ms-toolsai.jupyter",
-        "charliermarsh.ruff"
+        "charliermarsh.ruff",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
       ]
     }
   },
