@@ -34,7 +34,7 @@ Your task is to build a **prototype system** with three components:
 
 ### Seed Data (`./data/seed_transcripts.json`)
 
-Five sample call transcripts representing different call types. Each includes timestamped utterances, call metadata, and ground-truth QA scores from a human reviewer.
+Seven sample call transcripts representing different call types. Each includes timestamped utterances, call metadata, and ground-truth QA scores from a human reviewer.
 
 You are expected to **augment this seed data** by generating additional synthetic transcripts (15–30 total). This is part of the evaluation.
 
@@ -45,9 +45,9 @@ Your QA engine should evaluate transcripts against these five dimensions:
 | Dimension | Description | Weight |
 |---|---|---|
 | **Greeting & Identity Verification** | Rep introduced themselves, verified patient identity (name + DOB), stated purpose | 15% |
-| **Empathy & Tone** | Acknowledged concerns, empathetic language, professional tone throughout | 20% |
+| **Empathy & Tone** | Acknowledged concerns, empathetic language, professional tone throughout | 25% |
 | **Accuracy & Completeness** | Correct information, all questions addressed, no loose ends | 25% |
-| **Protocol Adherence** | Followed appropriate workflow for the call type | 25% |
+| **Protocol Adherence** | Followed appropriate workflow for the call type (protocols are documented in the company's internal knowledge base) | 25% |
 | **Closing & Next Steps** | Summarized actions, confirmed next steps, closed appropriately | 15% |
 
 Each dimension: scored 1–5. Overall score: weighted average.
@@ -72,7 +72,7 @@ Extend the system so that:
 - QA evaluations are stored (in-memory or SQLite — your choice)
 - The system aggregates evaluations by rep ID and identifies recurring weaknesses
 - Given a rep's history, it generates a **personalized coaching summary** via Claude
-- Bonus: design a feedback mechanism where coaching could be fed into a real-time agent prompt
+- Bonus: design a feedback mechanism where coaching insights are automatically incorporated into future call handling
 
 ### Component 3: Admin Dashboard
 
@@ -92,7 +92,7 @@ A simple web UI (Streamlit, Gradio, Flask, FastAPI + HTML — your choice) that:
 | Dimension | Weight | What We're Looking For |
 |---|---|---|
 | System Design & Architecture | 20% | Clean separation of concerns, meaningful abstractions, extensible structure |
-| AI Integration Quality | 25% | Thoughtful prompts, structured output (Pydantic), error handling, token awareness |
+| AI Integration Quality | 25% | Thoughtful prompts, structured output handling, error handling, token awareness |
 | Data Thinking | 15% | Realistic synthetic data, edge cases, systematic generation approach |
 | Working Style & Tool Usage | 25% | Effective use of AI assistants, fast iteration, debugging skill, time management |
 | Communication | 15% | Thinking out loud, explaining design choices, articulating trade-offs |
