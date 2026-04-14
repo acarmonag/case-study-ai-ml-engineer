@@ -2,7 +2,7 @@
 
 ## Call Transcript QA & Conversational Agent Self-Improvement System
 
-**Time:** 90 minutes · **Format:** Live screenshared session · **LLM:** Anthropic Claude (API key provided)
+**Time:** 60 minutes · **Format:** Live screenshared session · **LLM:** Anthropic Claude (API key provided)
 
 ---
 
@@ -117,11 +117,11 @@ A simple web UI (Streamlit, Gradio, Flask, FastAPI + HTML — your choice) that:
 
 | Phase | Time | Focus |
 |---|---|---|
-| 0–10 min | Read the brief, ask questions, plan your approach out loud |
-| 10–50 min | QA engine + data generation + self-improvement logic |
-| 50–75 min | Admin dashboard, wire everything together |
-| 75–85 min | Test, fix bugs, polish |
-| 85–90 min | Walk us through what you built and what you'd do next |
+| 0–5 min | Read the brief, ask questions, plan your approach out loud |
+| 5–35 min | QA engine + data generation + self-improvement logic |
+| 35–50 min | Admin dashboard, wire everything together |
+| 50–55 min | Test, fix bugs, polish |
+| 55–60 min | Walk us through what you built and what you'd do next |
 
 It's completely fine — and expected — that you won't finish everything. We'd rather see a well-architected partial solution than a rushed complete one.
 
