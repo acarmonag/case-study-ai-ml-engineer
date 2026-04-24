@@ -60,6 +60,8 @@ The implementation uses Python, Claude as the primary LLM, structured outputs, S
 
 I used ChatGPT to help design the prompts for each specialized agent.
 
+Link of the chat: https://chatgpt.com/share/69ebbc35-da0c-83e9-b70f-71457db39c31
+
 ---
 
 ## Shared Agent Handoff Contract
