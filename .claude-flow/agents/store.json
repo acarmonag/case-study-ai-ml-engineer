@@ -1,0 +1,89 @@
+{
+  "agents": {
+    "agent-1777052868872-kssbod": {
+      "agentId": "agent-1777052868872-kssbod",
+      "agentType": "coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:47:48.872Z",
+      "domain": "implementation",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    },
+    "agent-1777052873058-ve6tlh": {
+      "agentId": "agent-1777052873058-ve6tlh",
+      "agentType": "reviewer",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:47:53.058Z",
+      "domain": "code-quality",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    },
+    "agent-1777052889731-dwoomj": {
+      "agentId": "agent-1777052889731-dwoomj",
+      "agentType": "tester",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:48:09.731Z",
+      "domain": "quality-assurance",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    },
+    "agent-1777052900675-kyte0j": {
+      "agentId": "agent-1777052900675-kyte0j",
+      "agentType": "planner",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:48:20.675Z",
+      "domain": "architecture",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    },
+    "agent-1777052904890-wlmrp6": {
+      "agentId": "agent-1777052904890-wlmrp6",
+      "agentType": "researcher",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:48:24.890Z",
+      "domain": "research",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    },
+    "agent-1777052910626-zb31v1": {
+      "agentId": "agent-1777052910626-zb31v1",
+      "agentType": "security-auditor",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "model": "sonnet"
+      },
+      "createdAt": "2026-04-24T17:48:30.626Z",
+      "domain": "security",
+      "model": "sonnet",
+      "modelRoutedBy": "explicit"
+    }
+  },
+  "version": "3.0.0"
+}

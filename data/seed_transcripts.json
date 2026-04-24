@@ -7,7 +7,7 @@
     "patient_satisfaction_score": 4.5,
     "ground_truth_qa": {
       "overall_score": 4.2,
-      "reviewer_notes": "Strong greeting and empathy. Minor gap in confirming next steps — rep did not repeat the appointment date back to the patient before closing.",
+      "reviewer_notes": "Strong greeting and empathy. Minor gap in confirming next steps \u2014 rep did not repeat the appointment date back to the patient before closing.",
       "dimension_scores": {
         "greeting_identity_verification": 5,
         "empathy_tone": 5,
@@ -17,16 +17,56 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"},
-      {"timestamp": "00:00:06", "speaker": "patient", "text": "Hi Maria, I need to schedule a follow-up appointment with Dr. Patel. He told me to come back in two weeks."},
-      {"timestamp": "00:00:12", "speaker": "rep", "text": "I'd be happy to help you with that. Before we get started, can I verify your name and date of birth for security purposes?"},
-      {"timestamp": "00:00:17", "speaker": "patient", "text": "Sure, it's James Henderson, date of birth March 15, 1978."},
-      {"timestamp": "00:00:22", "speaker": "rep", "text": "Thank you, James. I've pulled up your chart. I can see Dr. Patel's note here about the follow-up. Let me check his availability for the next two weeks."},
-      {"timestamp": "00:00:35", "speaker": "rep", "text": "I have openings on Tuesday April 8th at 10 AM, or Thursday April 10th at 2:30 PM. Do either of those work for you?"},
-      {"timestamp": "00:00:42", "speaker": "patient", "text": "Tuesday at 10 works great."},
-      {"timestamp": "00:00:45", "speaker": "rep", "text": "Perfect. I've got you down for Tuesday April 8th at 10 AM with Dr. Patel. You'll receive a confirmation text and email shortly. Is there anything else I can help you with?"},
-      {"timestamp": "00:00:55", "speaker": "patient", "text": "No, that's it. Thanks Maria."},
-      {"timestamp": "00:00:57", "speaker": "rep", "text": "You're welcome, James. Have a great day!"}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"
+      },
+      {
+        "timestamp": "00:00:06",
+        "speaker": "patient",
+        "text": "Hi Maria, I need to schedule a follow-up appointment with Dr. Patel. He told me to come back in two weeks."
+      },
+      {
+        "timestamp": "00:00:12",
+        "speaker": "rep",
+        "text": "I'd be happy to help you with that. Before we get started, can I verify your name and date of birth for security purposes?"
+      },
+      {
+        "timestamp": "00:00:17",
+        "speaker": "patient",
+        "text": "Sure, it's James Henderson, date of birth March 15, 1978."
+      },
+      {
+        "timestamp": "00:00:22",
+        "speaker": "rep",
+        "text": "Thank you, James. I've pulled up your chart. I can see Dr. Patel's note here about the follow-up. Let me check his availability for the next two weeks."
+      },
+      {
+        "timestamp": "00:00:35",
+        "speaker": "rep",
+        "text": "I have openings on Tuesday April 8th at 10 AM, or Thursday April 10th at 2:30 PM. Do either of those work for you?"
+      },
+      {
+        "timestamp": "00:00:42",
+        "speaker": "patient",
+        "text": "Tuesday at 10 works great."
+      },
+      {
+        "timestamp": "00:00:45",
+        "speaker": "rep",
+        "text": "Perfect. I've got you down for Tuesday April 8th at 10 AM with Dr. Patel. You'll receive a confirmation text and email shortly. Is there anything else I can help you with?"
+      },
+      {
+        "timestamp": "00:00:55",
+        "speaker": "patient",
+        "text": "No, that's it. Thanks Maria."
+      },
+      {
+        "timestamp": "00:00:57",
+        "speaker": "rep",
+        "text": "You're welcome, James. Have a great day!"
+      }
     ]
   },
   {
@@ -47,19 +87,71 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:03", "speaker": "rep", "text": "Third Way Health, how can I help?"},
-      {"timestamp": "00:00:06", "speaker": "patient", "text": "Hi, I'm calling because I got a bill that says my insurance didn't cover my last visit, but I thought it would be covered."},
-      {"timestamp": "00:00:14", "speaker": "rep", "text": "Okay, what's your name?"},
-      {"timestamp": "00:00:16", "speaker": "patient", "text": "Linda Torres."},
-      {"timestamp": "00:00:18", "speaker": "rep", "text": "Alright, let me pull that up. Yeah, so it looks like your plan changed effective January 1st. Your new plan has a $40 copay for specialist visits, which is what this charge is."},
-      {"timestamp": "00:00:30", "speaker": "patient", "text": "Wait, my plan changed? I didn't know about that. Can you explain what's different now?"},
-      {"timestamp": "00:00:36", "speaker": "rep", "text": "That would be something you'd need to check with your employer or your insurance company directly. We just bill based on what's on file."},
-      {"timestamp": "00:00:44", "speaker": "patient", "text": "But I don't understand why it changed. I've been coming here for years and never had a copay for Dr. Kim."},
-      {"timestamp": "00:00:52", "speaker": "rep", "text": "I understand, but we don't control the insurance plans. The $40 is correct based on your current coverage. You can pay that over the phone now or at your next visit."},
-      {"timestamp": "00:01:02", "speaker": "patient", "text": "I guess I'll pay at my next visit. This is really frustrating."},
-      {"timestamp": "00:01:07", "speaker": "rep", "text": "Okay, noted. Anything else?"},
-      {"timestamp": "00:01:09", "speaker": "patient", "text": "No."},
-      {"timestamp": "00:01:10", "speaker": "rep", "text": "Alright, bye."}
+      {
+        "timestamp": "00:00:03",
+        "speaker": "rep",
+        "text": "Third Way Health, how can I help?"
+      },
+      {
+        "timestamp": "00:00:06",
+        "speaker": "patient",
+        "text": "Hi, I'm calling because I got a bill that says my insurance didn't cover my last visit, but I thought it would be covered."
+      },
+      {
+        "timestamp": "00:00:14",
+        "speaker": "rep",
+        "text": "Okay, what's your name?"
+      },
+      {
+        "timestamp": "00:00:16",
+        "speaker": "patient",
+        "text": "Linda Torres."
+      },
+      {
+        "timestamp": "00:00:18",
+        "speaker": "rep",
+        "text": "Alright, let me pull that up. Yeah, so it looks like your plan changed effective January 1st. Your new plan has a $40 copay for specialist visits, which is what this charge is."
+      },
+      {
+        "timestamp": "00:00:30",
+        "speaker": "patient",
+        "text": "Wait, my plan changed? I didn't know about that. Can you explain what's different now?"
+      },
+      {
+        "timestamp": "00:00:36",
+        "speaker": "rep",
+        "text": "That would be something you'd need to check with your employer or your insurance company directly. We just bill based on what's on file."
+      },
+      {
+        "timestamp": "00:00:44",
+        "speaker": "patient",
+        "text": "But I don't understand why it changed. I've been coming here for years and never had a copay for Dr. Kim."
+      },
+      {
+        "timestamp": "00:00:52",
+        "speaker": "rep",
+        "text": "I understand, but we don't control the insurance plans. The $40 is correct based on your current coverage. You can pay that over the phone now or at your next visit."
+      },
+      {
+        "timestamp": "00:01:02",
+        "speaker": "patient",
+        "text": "I guess I'll pay at my next visit. This is really frustrating."
+      },
+      {
+        "timestamp": "00:01:07",
+        "speaker": "rep",
+        "text": "Okay, noted. Anything else?"
+      },
+      {
+        "timestamp": "00:01:09",
+        "speaker": "patient",
+        "text": "No."
+      },
+      {
+        "timestamp": "00:01:10",
+        "speaker": "rep",
+        "text": "Alright, bye."
+      }
     ]
   },
   {
@@ -80,20 +172,76 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"},
-      {"timestamp": "00:00:06", "speaker": "patient", "text": "Yeah, I just got a bill for $1,200 and I'm pretty upset. I had no idea my visit was going to cost this much. Nobody told me."},
-      {"timestamp": "00:00:15", "speaker": "rep", "text": "I completely understand how frustrating an unexpected bill can be. I'm sorry you're dealing with this. Let me look into this for you right away. Could I get your name and date of birth so I can pull up your account?"},
-      {"timestamp": "00:00:25", "speaker": "patient", "text": "Robert Chen, July 22, 1985."},
-      {"timestamp": "00:00:30", "speaker": "rep", "text": "Thank you, Robert. I have your account here. I can see the charge from your visit on February 12th. Let me break this down for you so we can understand exactly what's included."},
-      {"timestamp": "00:00:42", "speaker": "rep", "text": "So the total was $1,200, which includes the office visit at $250, lab work at $450, and an imaging study at $500. Your insurance covered $620 of that, leaving a patient responsibility of $580. It looks like the $1,200 figure on your statement is the pre-insurance amount — your actual balance is $580."},
-      {"timestamp": "00:01:05", "speaker": "patient", "text": "Oh — okay, that's different. $580 is still a lot though. Is there any way to set up a payment plan?"},
-      {"timestamp": "00:01:12", "speaker": "rep", "text": "Absolutely. We offer interest-free payment plans. I can split that $580 into four monthly payments of $145, or we can do six payments of about $97. Which would work better for you?"},
-      {"timestamp": "00:01:25", "speaker": "patient", "text": "Six payments would be much more manageable. Let's do that."},
-      {"timestamp": "00:01:29", "speaker": "rep", "text": "Great, I've set that up for you. Your first payment of $96.67 will be due on April 1st, and then on the first of each month after that through September. You'll get an email confirmation with all the details. Would you like me to also set up autopay so you don't have to worry about it?"},
-      {"timestamp": "00:01:48", "speaker": "patient", "text": "Yes, please. And thanks for explaining all that — I feel a lot better now."},
-      {"timestamp": "00:01:53", "speaker": "rep", "text": "I'm glad I could help, Robert. Just to confirm: you're set up for six monthly payments of $96.67 starting April 1st with autopay enabled. You'll get the confirmation email within the hour. Is there anything else I can help with?"},
-      {"timestamp": "00:02:05", "speaker": "patient", "text": "No, that's everything. Thank you, Maria."},
-      {"timestamp": "00:02:08", "speaker": "rep", "text": "You're welcome, Robert. Don't hesitate to call back if any other questions come up. Have a wonderful day!"}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"
+      },
+      {
+        "timestamp": "00:00:06",
+        "speaker": "patient",
+        "text": "Yeah, I just got a bill for $1,200 and I'm pretty upset. I had no idea my visit was going to cost this much. Nobody told me."
+      },
+      {
+        "timestamp": "00:00:15",
+        "speaker": "rep",
+        "text": "I completely understand how frustrating an unexpected bill can be. I'm sorry you're dealing with this. Let me look into this for you right away. Could I get your name and date of birth so I can pull up your account?"
+      },
+      {
+        "timestamp": "00:00:25",
+        "speaker": "patient",
+        "text": "Robert Chen, July 22, 1985."
+      },
+      {
+        "timestamp": "00:00:30",
+        "speaker": "rep",
+        "text": "Thank you, Robert. I have your account here. I can see the charge from your visit on February 12th. Let me break this down for you so we can understand exactly what's included."
+      },
+      {
+        "timestamp": "00:00:42",
+        "speaker": "rep",
+        "text": "So the total was $1,200, which includes the office visit at $250, lab work at $450, and an imaging study at $500. Your insurance covered $620 of that, leaving a patient responsibility of $580. It looks like the $1,200 figure on your statement is the pre-insurance amount \u2014 your actual balance is $580."
+      },
+      {
+        "timestamp": "00:01:05",
+        "speaker": "patient",
+        "text": "Oh \u2014 okay, that's different. $580 is still a lot though. Is there any way to set up a payment plan?"
+      },
+      {
+        "timestamp": "00:01:12",
+        "speaker": "rep",
+        "text": "Absolutely. We offer interest-free payment plans. I can split that $580 into four monthly payments of $145, or we can do six payments of about $97. Which would work better for you?"
+      },
+      {
+        "timestamp": "00:01:25",
+        "speaker": "patient",
+        "text": "Six payments would be much more manageable. Let's do that."
+      },
+      {
+        "timestamp": "00:01:29",
+        "speaker": "rep",
+        "text": "Great, I've set that up for you. Your first payment of $96.67 will be due on April 1st, and then on the first of each month after that through September. You'll get an email confirmation with all the details. Would you like me to also set up autopay so you don't have to worry about it?"
+      },
+      {
+        "timestamp": "00:01:48",
+        "speaker": "patient",
+        "text": "Yes, please. And thanks for explaining all that \u2014 I feel a lot better now."
+      },
+      {
+        "timestamp": "00:01:53",
+        "speaker": "rep",
+        "text": "I'm glad I could help, Robert. Just to confirm: you're set up for six monthly payments of $96.67 starting April 1st with autopay enabled. You'll get the confirmation email within the hour. Is there anything else I can help with?"
+      },
+      {
+        "timestamp": "00:02:05",
+        "speaker": "patient",
+        "text": "No, that's everything. Thank you, Maria."
+      },
+      {
+        "timestamp": "00:02:08",
+        "speaker": "rep",
+        "text": "You're welcome, Robert. Don't hesitate to call back if any other questions come up. Have a wonderful day!"
+      }
     ]
   },
   {
@@ -104,7 +252,7 @@
     "patient_satisfaction_score": 4.0,
     "ground_truth_qa": {
       "overall_score": 3.6,
-      "reviewer_notes": "Identity verification was done correctly. Rep handled the refill request efficiently but missed asking which pharmacy to send the prescription to — had to be corrected by the patient. Closing was adequate.",
+      "reviewer_notes": "Identity verification was done correctly. Rep handled the refill request efficiently but missed asking which pharmacy to send the prescription to \u2014 had to be corrected by the patient. Closing was adequate.",
       "dimension_scores": {
         "greeting_identity_verification": 4,
         "empathy_tone": 4,
@@ -114,18 +262,66 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Third Way Health, this is Daniel. How can I help you?"},
-      {"timestamp": "00:00:05", "speaker": "patient", "text": "Hi Daniel, I need to get my blood pressure medication refilled. I'm almost out."},
-      {"timestamp": "00:00:10", "speaker": "rep", "text": "Sure, I can help with that. Let me verify your information first. Can I get your full name and date of birth?"},
-      {"timestamp": "00:00:15", "speaker": "patient", "text": "Patricia Nguyen, November 3rd, 1962."},
-      {"timestamp": "00:00:20", "speaker": "rep", "text": "Thank you, Patricia. I can see your prescription for Lisinopril 10mg. It looks like you have two refills remaining. Let me go ahead and send that through."},
-      {"timestamp": "00:00:32", "speaker": "rep", "text": "Alright, I've submitted the refill request. It should be ready within 24 hours."},
-      {"timestamp": "00:00:37", "speaker": "patient", "text": "Wait — which pharmacy did you send it to? I switched to the CVS on Main Street last month."},
-      {"timestamp": "00:00:43", "speaker": "rep", "text": "Oh, I'm sorry about that. I sent it to the Walgreens on Oak Avenue, which is what we have on file. Let me cancel that and resend it to the CVS on Main Street. Can you confirm the address?"},
-      {"timestamp": "00:00:55", "speaker": "patient", "text": "It's 2340 Main Street."},
-      {"timestamp": "00:00:58", "speaker": "rep", "text": "Got it. I've updated your preferred pharmacy and resent the refill to CVS at 2340 Main Street. Should be ready within 24 hours. I'll also update your chart so this doesn't happen next time. Is there anything else?"},
-      {"timestamp": "00:01:12", "speaker": "patient", "text": "No, that's all. Thanks for fixing that."},
-      {"timestamp": "00:01:15", "speaker": "rep", "text": "Of course, Patricia. Sorry again for the mix-up. Have a good evening!"}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Third Way Health, this is Daniel. How can I help you?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "Hi Daniel, I need to get my blood pressure medication refilled. I'm almost out."
+      },
+      {
+        "timestamp": "00:00:10",
+        "speaker": "rep",
+        "text": "Sure, I can help with that. Let me verify your information first. Can I get your full name and date of birth?"
+      },
+      {
+        "timestamp": "00:00:15",
+        "speaker": "patient",
+        "text": "Patricia Nguyen, November 3rd, 1962."
+      },
+      {
+        "timestamp": "00:00:20",
+        "speaker": "rep",
+        "text": "Thank you, Patricia. I can see your prescription for Lisinopril 10mg. It looks like you have two refills remaining. Let me go ahead and send that through."
+      },
+      {
+        "timestamp": "00:00:32",
+        "speaker": "rep",
+        "text": "Alright, I've submitted the refill request. It should be ready within 24 hours."
+      },
+      {
+        "timestamp": "00:00:37",
+        "speaker": "patient",
+        "text": "Wait \u2014 which pharmacy did you send it to? I switched to the CVS on Main Street last month."
+      },
+      {
+        "timestamp": "00:00:43",
+        "speaker": "rep",
+        "text": "Oh, I'm sorry about that. I sent it to the Walgreens on Oak Avenue, which is what we have on file. Let me cancel that and resend it to the CVS on Main Street. Can you confirm the address?"
+      },
+      {
+        "timestamp": "00:00:55",
+        "speaker": "patient",
+        "text": "It's 2340 Main Street."
+      },
+      {
+        "timestamp": "00:00:58",
+        "speaker": "rep",
+        "text": "Got it. I've updated your preferred pharmacy and resent the refill to CVS at 2340 Main Street. Should be ready within 24 hours. I'll also update your chart so this doesn't happen next time. Is there anything else?"
+      },
+      {
+        "timestamp": "00:01:12",
+        "speaker": "patient",
+        "text": "No, that's all. Thanks for fixing that."
+      },
+      {
+        "timestamp": "00:01:15",
+        "speaker": "rep",
+        "text": "Of course, Patricia. Sorry again for the mix-up. Have a good evening!"
+      }
     ]
   },
   {
@@ -136,7 +332,7 @@
     "patient_satisfaction_score": 2.0,
     "ground_truth_qa": {
       "overall_score": 2.5,
-      "reviewer_notes": "Concerning call. Patient described symptoms suggesting possible cardiac issue (chest tightness, shortness of breath). Rep did not follow triage escalation protocol — should have transferred to clinical nurse line immediately. Instead attempted to schedule a routine appointment. Identity verification was done. Closing was abrupt.",
+      "reviewer_notes": "Concerning call. Patient described symptoms suggesting possible cardiac issue (chest tightness, shortness of breath). Rep did not follow triage escalation protocol \u2014 should have transferred to clinical nurse line immediately. Instead attempted to schedule a routine appointment. Identity verification was done. Closing was abrupt.",
       "dimension_scores": {
         "greeting_identity_verification": 4,
         "empathy_tone": 2,
@@ -146,20 +342,76 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Third Way Health, this is Kevin. How can I assist you?"},
-      {"timestamp": "00:00:05", "speaker": "patient", "text": "Hi, um, I've been having some chest tightness and I'm a little short of breath. It started yesterday and it's not going away."},
-      {"timestamp": "00:00:14", "speaker": "rep", "text": "I'm sorry to hear that. Let me verify your information. Can I get your name and date of birth?"},
-      {"timestamp": "00:00:19", "speaker": "patient", "text": "Michael Okafor, August 8th, 1955."},
-      {"timestamp": "00:00:24", "speaker": "rep", "text": "Thank you, Michael. So you're having some chest tightness? Let me see when we can get you in to see your doctor."},
-      {"timestamp": "00:00:32", "speaker": "patient", "text": "Is this something I should be worried about? I'm 70 years old and I have a history of high blood pressure."},
-      {"timestamp": "00:00:40", "speaker": "rep", "text": "I'm not a medical professional so I can't really say, but I can get you an appointment. Dr. Ramirez has an opening next Wednesday at 11 AM. Would that work?"},
-      {"timestamp": "00:00:50", "speaker": "patient", "text": "Next Wednesday? That's five days from now. I'm kind of worried about this."},
-      {"timestamp": "00:00:56", "speaker": "rep", "text": "That's the earliest we have. If you feel like it's an emergency, you could always go to the ER."},
-      {"timestamp": "00:01:04", "speaker": "patient", "text": "I don't know if it's an emergency. I just want someone to tell me if I should be worried."},
-      {"timestamp": "00:01:10", "speaker": "rep", "text": "I understand. Unfortunately I can't give medical advice. Would you like me to book the Wednesday appointment?"},
-      {"timestamp": "00:01:17", "speaker": "patient", "text": "I guess so. Yeah, book it."},
-      {"timestamp": "00:01:20", "speaker": "rep", "text": "Done. Wednesday at 11 AM with Dr. Ramirez. You'll get a confirmation. If things get worse, definitely go to the ER. Take care."},
-      {"timestamp": "00:01:30", "speaker": "patient", "text": "Okay... thanks."}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Third Way Health, this is Kevin. How can I assist you?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "Hi, um, I've been having some chest tightness and I'm a little short of breath. It started yesterday and it's not going away."
+      },
+      {
+        "timestamp": "00:00:14",
+        "speaker": "rep",
+        "text": "I'm sorry to hear that. Let me verify your information. Can I get your name and date of birth?"
+      },
+      {
+        "timestamp": "00:00:19",
+        "speaker": "patient",
+        "text": "Michael Okafor, August 8th, 1955."
+      },
+      {
+        "timestamp": "00:00:24",
+        "speaker": "rep",
+        "text": "Thank you, Michael. So you're having some chest tightness? Let me see when we can get you in to see your doctor."
+      },
+      {
+        "timestamp": "00:00:32",
+        "speaker": "patient",
+        "text": "Is this something I should be worried about? I'm 70 years old and I have a history of high blood pressure."
+      },
+      {
+        "timestamp": "00:00:40",
+        "speaker": "rep",
+        "text": "I'm not a medical professional so I can't really say, but I can get you an appointment. Dr. Ramirez has an opening next Wednesday at 11 AM. Would that work?"
+      },
+      {
+        "timestamp": "00:00:50",
+        "speaker": "patient",
+        "text": "Next Wednesday? That's five days from now. I'm kind of worried about this."
+      },
+      {
+        "timestamp": "00:00:56",
+        "speaker": "rep",
+        "text": "That's the earliest we have. If you feel like it's an emergency, you could always go to the ER."
+      },
+      {
+        "timestamp": "00:01:04",
+        "speaker": "patient",
+        "text": "I don't know if it's an emergency. I just want someone to tell me if I should be worried."
+      },
+      {
+        "timestamp": "00:01:10",
+        "speaker": "rep",
+        "text": "I understand. Unfortunately I can't give medical advice. Would you like me to book the Wednesday appointment?"
+      },
+      {
+        "timestamp": "00:01:17",
+        "speaker": "patient",
+        "text": "I guess so. Yeah, book it."
+      },
+      {
+        "timestamp": "00:01:20",
+        "speaker": "rep",
+        "text": "Done. Wednesday at 11 AM with Dr. Ramirez. You'll get a confirmation. If things get worse, definitely go to the ER. Take care."
+      },
+      {
+        "timestamp": "00:01:30",
+        "speaker": "patient",
+        "text": "Okay... thanks."
+      }
     ]
   },
   {
@@ -180,59 +432,271 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"},
-      {"timestamp": "00:00:07", "speaker": "patient", "text": "Yeah hi, I am absolutely furious right now. I just got a letter saying my account has been sent to collections for $2,847. Nobody ever told me I owed this much. This is completely unacceptable."},
-      {"timestamp": "00:00:18", "speaker": "rep", "text": "I'm really sorry to hear that, and I completely understand how upsetting it must be to receive a collections notice unexpectedly. Let me look into this right away. Can I start by verifying your name and date of birth?"},
-      {"timestamp": "00:00:28", "speaker": "patient", "text": "Angela Washington, May 14th, 1971. And I want this fixed today."},
-      {"timestamp": "00:00:34", "speaker": "rep", "text": "Thank you, Angela. I've pulled up your account and I can see the balance you're referring to. I want to get to the bottom of this with you. Can you give me just a moment while I review the charges in detail?"},
-      {"timestamp": "00:00:44", "speaker": "patient", "text": "Fine, but I'm not hanging up until this is resolved."},
-      {"timestamp": "00:00:48", "speaker": "rep", "text": "Absolutely, I'm not going anywhere. Okay, so I can see there are charges from two separate visits on your account. The first is from November 15th, 2025, for $1,340, and the second is from December 3rd, 2025, for $1,507. Together those total $2,847."},
-      {"timestamp": "00:01:05", "speaker": "patient", "text": "Two visits? I had my annual physical in November and then I went back in December because my doctor wanted additional bloodwork. Both of those should be covered by my insurance."},
-      {"timestamp": "00:01:16", "speaker": "rep", "text": "That makes sense. Let me check what happened with the insurance processing for both visits. I can see your insurance is Blue Cross Blue Shield, correct?"},
-      {"timestamp": "00:01:24", "speaker": "patient", "text": "Yes, Blue Cross PPO through my employer. I've had the same plan for three years. Everything has always been covered before."},
-      {"timestamp": "00:01:32", "speaker": "rep", "text": "Okay, let me dig into the claims. I may need to put you on a brief hold to check with our billing department. Would that be alright?"},
-      {"timestamp": "00:01:40", "speaker": "patient", "text": "I guess. But please make it quick."},
-      {"timestamp": "00:01:44", "speaker": "rep", "text": "I'll be as fast as I can. One moment please."},
-      {"timestamp": "00:04:20", "speaker": "rep", "text": "Thank you so much for holding, Angela. I appreciate your patience. I've got some information that I think will help clarify things. Let me walk through what I found."},
-      {"timestamp": "00:04:30", "speaker": "patient", "text": "Okay, go ahead."},
-      {"timestamp": "00:04:33", "speaker": "rep", "text": "So for your November 15th visit — the annual physical — your insurance actually did process a payment. They paid $1,000 of the $1,340, leaving a patient responsibility of $340. That $340 is your deductible and copay, which appears correct based on your plan details."},
-      {"timestamp": "00:04:52", "speaker": "patient", "text": "Okay, $340 I can understand. That's my deductible. But what about the rest? That's still over $2,500."},
-      {"timestamp": "00:05:00", "speaker": "rep", "text": "Right. Now here's where it gets complicated. The December 3rd visit — the follow-up bloodwork — that entire claim was denied by Blue Cross. The full $1,507 was applied to patient responsibility, and that's the bulk of what ended up in collections."},
-      {"timestamp": "00:05:16", "speaker": "patient", "text": "Denied? Why would they deny bloodwork that my own doctor ordered? That doesn't make any sense."},
-      {"timestamp": "00:05:22", "speaker": "rep", "text": "I agree, it doesn't seem right. Let me look at the denial reason. The explanation of benefits shows denial code CO-4, which means the procedure code is inconsistent with the modifier used, or a required modifier is missing."},
-      {"timestamp": "00:05:40", "speaker": "patient", "text": "I have absolutely no idea what that means."},
-      {"timestamp": "00:05:44", "speaker": "rep", "text": "In plain terms, it typically means there was a coding error when we submitted the claim to your insurance. The wrong procedure code may have been used, or a required modifier wasn't included. This is something that can usually be corrected and resubmitted."},
-      {"timestamp": "00:05:58", "speaker": "patient", "text": "So this is your billing department's mistake? And you sent me to collections over your own coding error?"},
-      {"timestamp": "00:06:06", "speaker": "rep", "text": "I completely understand why you're upset, and I want to be transparent — it does look like there may have been a coding error on our end. I can't say with absolute certainty without our billing team reviewing the original claim, but the denial reason strongly suggests that. And you should not have been sent to collections while this was still unresolved. I sincerely apologize."},
-      {"timestamp": "00:06:28", "speaker": "patient", "text": "Is this going to affect my credit? I have a mortgage application that I'm in the middle of."},
-      {"timestamp": "00:06:34", "speaker": "rep", "text": "That's a really important concern. Generally, medical debt has additional protections before it can appear on credit reports, and recent regulations have increased those protections. However, I want to make sure we get this pulled from collections as quickly as possible. Let me put you on hold one more time so I can speak with our billing supervisor directly about next steps. Is that okay?"},
-      {"timestamp": "00:06:56", "speaker": "patient", "text": "Yes. And please tell them I want this resolved today."},
-      {"timestamp": "00:07:00", "speaker": "rep", "text": "I will. Just a few minutes, I promise."},
-      {"timestamp": "00:10:35", "speaker": "rep", "text": "Angela, thank you again for holding. I spoke with the billing supervisor and here's the plan. First, we are placing an immediate hold on the collections account. That means no further collection activity while we sort this out."},
-      {"timestamp": "00:10:50", "speaker": "patient", "text": "Okay, good. What else?"},
-      {"timestamp": "00:10:53", "speaker": "rep", "text": "Second, our billing team is going to review the December 3rd claim — that's claim number BCX-2025-4471 — and correct the procedure codes. Once corrected, we'll resubmit it to Blue Cross. The resubmission process typically takes 10 to 15 business days for Blue Cross to process."},
-      {"timestamp": "00:11:10", "speaker": "patient", "text": "And the $340 from November?"},
-      {"timestamp": "00:11:14", "speaker": "rep", "text": "That $340 is the legitimate patient responsibility from your annual physical — the deductible and copay. That portion is accurate. I know it's frustrating to deal with any bill right now, but I want to be upfront that that part is correct."},
-      {"timestamp": "00:11:30", "speaker": "patient", "text": "Fine. What do I do about the $340 then? I don't want to pay anything while you still have me in collections."},
-      {"timestamp": "00:11:38", "speaker": "rep", "text": "Completely understandable. Once the collections hold is in place — which the billing supervisor is processing right now — you'll only owe the $340. I can set up a payment plan for that if you'd like. We can do two payments of $170, or a single payment whenever you're ready."},
-      {"timestamp": "00:11:56", "speaker": "patient", "text": "Two payments. But I want something in writing confirming that the collections activity is being stopped and that you're resubmitting the claim."},
-      {"timestamp": "00:12:06", "speaker": "rep", "text": "Absolutely. I'll send you a confirmation email today that includes the collections hold reference number, the corrected claim resubmission details for claim BCX-2025-4471, and your payment plan for the $340. Let me confirm your email — we have a.washington@email.com on file?"},
-      {"timestamp": "00:12:26", "speaker": "patient", "text": "Yes, that's right."},
-      {"timestamp": "00:12:29", "speaker": "rep", "text": "Perfect. For the payment plan, your first payment of $170 would be due May 1st, and the second on June 1st. I'll include that in the confirmation email. Would you like to set up autopay?"},
-      {"timestamp": "00:12:42", "speaker": "patient", "text": "No. I'll pay manually. I want to keep track of everything myself until I'm confident this is actually being handled."},
-      {"timestamp": "00:12:50", "speaker": "rep", "text": "I completely understand. You can pay by phone, online through our patient portal, or by mail. All the details will be in the email."},
-      {"timestamp": "00:12:58", "speaker": "patient", "text": "What happens if Blue Cross still denies the claim after you resubmit with the corrected codes?"},
-      {"timestamp": "00:13:04", "speaker": "rep", "text": "Great question. If for some reason the corrected claim is still denied, our billing team will file a formal appeal on your behalf. We would not send the disputed amount back to collections while the appeal process is ongoing. I'll make a note on your account to ensure that."},
-      {"timestamp": "00:13:22", "speaker": "patient", "text": "How long does an appeal take?"},
-      {"timestamp": "00:13:25", "speaker": "rep", "text": "Appeals with Blue Cross typically take 30 to 45 days after submission. So worst case, if the resubmission is denied and we need to appeal, you're looking at about two to three months total. But based on the denial reason, I'm fairly confident the corrected claim will process normally."},
-      {"timestamp": "00:13:42", "speaker": "patient", "text": "Can I get the name and direct number for someone I can follow up with if I don't hear anything?"},
-      {"timestamp": "00:13:48", "speaker": "rep", "text": "Of course. The billing supervisor handling your case is Janet Torres. She can be reached at extension 4472 during business hours, Monday through Friday. I'll include her contact in the email as well."},
-      {"timestamp": "00:14:02", "speaker": "patient", "text": "Okay. Let me make sure I have all this. You're putting a hold on collections. You're resubmitting the December claim with corrected codes. I owe $340 for November, split into two payments on May 1st and June 1st. And Janet Torres at extension 4472 is my contact. Correct?"},
-      {"timestamp": "00:14:22", "speaker": "rep", "text": "That's exactly right, Angela. You've got it all. Is there anything else I can help you with today?"},
-      {"timestamp": "00:14:28", "speaker": "patient", "text": "No. I appreciate you actually taking the time to dig into this instead of just telling me to pay the bill. Thank you, Maria."},
-      {"timestamp": "00:14:36", "speaker": "rep", "text": "I'm really glad I could help, Angela. I know this has been incredibly stressful, and you had every right to be upset. We'll get this resolved. You'll have that confirmation email within the hour. Don't hesitate to call us or Janet directly if you need anything at all. Have a good rest of your day."},
-      {"timestamp": "00:14:52", "speaker": "patient", "text": "Thanks. Goodbye."},
-      {"timestamp": "00:14:54", "speaker": "rep", "text": "Goodbye, Angela."}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Thank you for calling Third Way Health, this is Maria. How can I help you today?"
+      },
+      {
+        "timestamp": "00:00:07",
+        "speaker": "patient",
+        "text": "Yeah hi, I am absolutely furious right now. I just got a letter saying my account has been sent to collections for $2,847. Nobody ever told me I owed this much. This is completely unacceptable."
+      },
+      {
+        "timestamp": "00:00:18",
+        "speaker": "rep",
+        "text": "I'm really sorry to hear that, and I completely understand how upsetting it must be to receive a collections notice unexpectedly. Let me look into this right away. Can I start by verifying your name and date of birth?"
+      },
+      {
+        "timestamp": "00:00:28",
+        "speaker": "patient",
+        "text": "Angela Washington, May 14th, 1971. And I want this fixed today."
+      },
+      {
+        "timestamp": "00:00:34",
+        "speaker": "rep",
+        "text": "Thank you, Angela. I've pulled up your account and I can see the balance you're referring to. I want to get to the bottom of this with you. Can you give me just a moment while I review the charges in detail?"
+      },
+      {
+        "timestamp": "00:00:44",
+        "speaker": "patient",
+        "text": "Fine, but I'm not hanging up until this is resolved."
+      },
+      {
+        "timestamp": "00:00:48",
+        "speaker": "rep",
+        "text": "Absolutely, I'm not going anywhere. Okay, so I can see there are charges from two separate visits on your account. The first is from November 15th, 2025, for $1,340, and the second is from December 3rd, 2025, for $1,507. Together those total $2,847."
+      },
+      {
+        "timestamp": "00:01:05",
+        "speaker": "patient",
+        "text": "Two visits? I had my annual physical in November and then I went back in December because my doctor wanted additional bloodwork. Both of those should be covered by my insurance."
+      },
+      {
+        "timestamp": "00:01:16",
+        "speaker": "rep",
+        "text": "That makes sense. Let me check what happened with the insurance processing for both visits. I can see your insurance is Blue Cross Blue Shield, correct?"
+      },
+      {
+        "timestamp": "00:01:24",
+        "speaker": "patient",
+        "text": "Yes, Blue Cross PPO through my employer. I've had the same plan for three years. Everything has always been covered before."
+      },
+      {
+        "timestamp": "00:01:32",
+        "speaker": "rep",
+        "text": "Okay, let me dig into the claims. I may need to put you on a brief hold to check with our billing department. Would that be alright?"
+      },
+      {
+        "timestamp": "00:01:40",
+        "speaker": "patient",
+        "text": "I guess. But please make it quick."
+      },
+      {
+        "timestamp": "00:01:44",
+        "speaker": "rep",
+        "text": "I'll be as fast as I can. One moment please."
+      },
+      {
+        "timestamp": "00:04:20",
+        "speaker": "rep",
+        "text": "Thank you so much for holding, Angela. I appreciate your patience. I've got some information that I think will help clarify things. Let me walk through what I found."
+      },
+      {
+        "timestamp": "00:04:30",
+        "speaker": "patient",
+        "text": "Okay, go ahead."
+      },
+      {
+        "timestamp": "00:04:33",
+        "speaker": "rep",
+        "text": "So for your November 15th visit \u2014 the annual physical \u2014 your insurance actually did process a payment. They paid $1,000 of the $1,340, leaving a patient responsibility of $340. That $340 is your deductible and copay, which appears correct based on your plan details."
+      },
+      {
+        "timestamp": "00:04:52",
+        "speaker": "patient",
+        "text": "Okay, $340 I can understand. That's my deductible. But what about the rest? That's still over $2,500."
+      },
+      {
+        "timestamp": "00:05:00",
+        "speaker": "rep",
+        "text": "Right. Now here's where it gets complicated. The December 3rd visit \u2014 the follow-up bloodwork \u2014 that entire claim was denied by Blue Cross. The full $1,507 was applied to patient responsibility, and that's the bulk of what ended up in collections."
+      },
+      {
+        "timestamp": "00:05:16",
+        "speaker": "patient",
+        "text": "Denied? Why would they deny bloodwork that my own doctor ordered? That doesn't make any sense."
+      },
+      {
+        "timestamp": "00:05:22",
+        "speaker": "rep",
+        "text": "I agree, it doesn't seem right. Let me look at the denial reason. The explanation of benefits shows denial code CO-4, which means the procedure code is inconsistent with the modifier used, or a required modifier is missing."
+      },
+      {
+        "timestamp": "00:05:40",
+        "speaker": "patient",
+        "text": "I have absolutely no idea what that means."
+      },
+      {
+        "timestamp": "00:05:44",
+        "speaker": "rep",
+        "text": "In plain terms, it typically means there was a coding error when we submitted the claim to your insurance. The wrong procedure code may have been used, or a required modifier wasn't included. This is something that can usually be corrected and resubmitted."
+      },
+      {
+        "timestamp": "00:05:58",
+        "speaker": "patient",
+        "text": "So this is your billing department's mistake? And you sent me to collections over your own coding error?"
+      },
+      {
+        "timestamp": "00:06:06",
+        "speaker": "rep",
+        "text": "I completely understand why you're upset, and I want to be transparent \u2014 it does look like there may have been a coding error on our end. I can't say with absolute certainty without our billing team reviewing the original claim, but the denial reason strongly suggests that. And you should not have been sent to collections while this was still unresolved. I sincerely apologize."
+      },
+      {
+        "timestamp": "00:06:28",
+        "speaker": "patient",
+        "text": "Is this going to affect my credit? I have a mortgage application that I'm in the middle of."
+      },
+      {
+        "timestamp": "00:06:34",
+        "speaker": "rep",
+        "text": "That's a really important concern. Generally, medical debt has additional protections before it can appear on credit reports, and recent regulations have increased those protections. However, I want to make sure we get this pulled from collections as quickly as possible. Let me put you on hold one more time so I can speak with our billing supervisor directly about next steps. Is that okay?"
+      },
+      {
+        "timestamp": "00:06:56",
+        "speaker": "patient",
+        "text": "Yes. And please tell them I want this resolved today."
+      },
+      {
+        "timestamp": "00:07:00",
+        "speaker": "rep",
+        "text": "I will. Just a few minutes, I promise."
+      },
+      {
+        "timestamp": "00:10:35",
+        "speaker": "rep",
+        "text": "Angela, thank you again for holding. I spoke with the billing supervisor and here's the plan. First, we are placing an immediate hold on the collections account. That means no further collection activity while we sort this out."
+      },
+      {
+        "timestamp": "00:10:50",
+        "speaker": "patient",
+        "text": "Okay, good. What else?"
+      },
+      {
+        "timestamp": "00:10:53",
+        "speaker": "rep",
+        "text": "Second, our billing team is going to review the December 3rd claim \u2014 that's claim number BCX-2025-4471 \u2014 and correct the procedure codes. Once corrected, we'll resubmit it to Blue Cross. The resubmission process typically takes 10 to 15 business days for Blue Cross to process."
+      },
+      {
+        "timestamp": "00:11:10",
+        "speaker": "patient",
+        "text": "And the $340 from November?"
+      },
+      {
+        "timestamp": "00:11:14",
+        "speaker": "rep",
+        "text": "That $340 is the legitimate patient responsibility from your annual physical \u2014 the deductible and copay. That portion is accurate. I know it's frustrating to deal with any bill right now, but I want to be upfront that that part is correct."
+      },
+      {
+        "timestamp": "00:11:30",
+        "speaker": "patient",
+        "text": "Fine. What do I do about the $340 then? I don't want to pay anything while you still have me in collections."
+      },
+      {
+        "timestamp": "00:11:38",
+        "speaker": "rep",
+        "text": "Completely understandable. Once the collections hold is in place \u2014 which the billing supervisor is processing right now \u2014 you'll only owe the $340. I can set up a payment plan for that if you'd like. We can do two payments of $170, or a single payment whenever you're ready."
+      },
+      {
+        "timestamp": "00:11:56",
+        "speaker": "patient",
+        "text": "Two payments. But I want something in writing confirming that the collections activity is being stopped and that you're resubmitting the claim."
+      },
+      {
+        "timestamp": "00:12:06",
+        "speaker": "rep",
+        "text": "Absolutely. I'll send you a confirmation email today that includes the collections hold reference number, the corrected claim resubmission details for claim BCX-2025-4471, and your payment plan for the $340. Let me confirm your email \u2014 we have a.washington@email.com on file?"
+      },
+      {
+        "timestamp": "00:12:26",
+        "speaker": "patient",
+        "text": "Yes, that's right."
+      },
+      {
+        "timestamp": "00:12:29",
+        "speaker": "rep",
+        "text": "Perfect. For the payment plan, your first payment of $170 would be due May 1st, and the second on June 1st. I'll include that in the confirmation email. Would you like to set up autopay?"
+      },
+      {
+        "timestamp": "00:12:42",
+        "speaker": "patient",
+        "text": "No. I'll pay manually. I want to keep track of everything myself until I'm confident this is actually being handled."
+      },
+      {
+        "timestamp": "00:12:50",
+        "speaker": "rep",
+        "text": "I completely understand. You can pay by phone, online through our patient portal, or by mail. All the details will be in the email."
+      },
+      {
+        "timestamp": "00:12:58",
+        "speaker": "patient",
+        "text": "What happens if Blue Cross still denies the claim after you resubmit with the corrected codes?"
+      },
+      {
+        "timestamp": "00:13:04",
+        "speaker": "rep",
+        "text": "Great question. If for some reason the corrected claim is still denied, our billing team will file a formal appeal on your behalf. We would not send the disputed amount back to collections while the appeal process is ongoing. I'll make a note on your account to ensure that."
+      },
+      {
+        "timestamp": "00:13:22",
+        "speaker": "patient",
+        "text": "How long does an appeal take?"
+      },
+      {
+        "timestamp": "00:13:25",
+        "speaker": "rep",
+        "text": "Appeals with Blue Cross typically take 30 to 45 days after submission. So worst case, if the resubmission is denied and we need to appeal, you're looking at about two to three months total. But based on the denial reason, I'm fairly confident the corrected claim will process normally."
+      },
+      {
+        "timestamp": "00:13:42",
+        "speaker": "patient",
+        "text": "Can I get the name and direct number for someone I can follow up with if I don't hear anything?"
+      },
+      {
+        "timestamp": "00:13:48",
+        "speaker": "rep",
+        "text": "Of course. The billing supervisor handling your case is Janet Torres. She can be reached at extension 4472 during business hours, Monday through Friday. I'll include her contact in the email as well."
+      },
+      {
+        "timestamp": "00:14:02",
+        "speaker": "patient",
+        "text": "Okay. Let me make sure I have all this. You're putting a hold on collections. You're resubmitting the December claim with corrected codes. I owe $340 for November, split into two payments on May 1st and June 1st. And Janet Torres at extension 4472 is my contact. Correct?"
+      },
+      {
+        "timestamp": "00:14:22",
+        "speaker": "rep",
+        "text": "That's exactly right, Angela. You've got it all. Is there anything else I can help you with today?"
+      },
+      {
+        "timestamp": "00:14:28",
+        "speaker": "patient",
+        "text": "No. I appreciate you actually taking the time to dig into this instead of just telling me to pay the bill. Thank you, Maria."
+      },
+      {
+        "timestamp": "00:14:36",
+        "speaker": "rep",
+        "text": "I'm really glad I could help, Angela. I know this has been incredibly stressful, and you had every right to be upset. We'll get this resolved. You'll have that confirmation email within the hour. Don't hesitate to call us or Janet directly if you need anything at all. Have a good rest of your day."
+      },
+      {
+        "timestamp": "00:14:52",
+        "speaker": "patient",
+        "text": "Thanks. Goodbye."
+      },
+      {
+        "timestamp": "00:14:54",
+        "speaker": "rep",
+        "text": "Goodbye, Angela."
+      }
     ]
   },
   {
@@ -253,24 +717,946 @@
       }
     },
     "transcript": [
-      {"timestamp": "00:00:02", "speaker": "rep", "text": "Third Way Health, this is Kevin. How can I help you?"},
-      {"timestamp": "00:00:05", "speaker": "patient", "text": "Hi Kevin. I need to refill my Sertraline. I'm running low."},
-      {"timestamp": "00:00:09", "speaker": "rep", "text": "Sure, I can help with that. Can I get your name and date of birth?"},
-      {"timestamp": "00:00:13", "speaker": "patient", "text": "Thomas Wheeler. December 2nd, 1988."},
-      {"timestamp": "00:00:18", "speaker": "rep", "text": "Thanks, Thomas. I see your Sertraline 100mg prescription here. You still have refills available on this. Let me process that for you."},
-      {"timestamp": "00:00:28", "speaker": "patient", "text": "Thanks. I... honestly, I almost didn't call. I've been going back and forth about whether to even keep taking it."},
-      {"timestamp": "00:00:36", "speaker": "rep", "text": "Oh yeah? Well, it's definitely important to stay on top of your medications. Your doctor prescribed it for a reason, so I'd stick with it."},
-      {"timestamp": "00:00:44", "speaker": "patient", "text": "I know. It's just... honestly, some days I wonder what the point of any of this is. I've been having these really dark thoughts lately. Like, wondering if anyone would even notice if I just... wasn't here anymore."},
-      {"timestamp": "00:00:58", "speaker": "rep", "text": "I'm sorry to hear you're going through a rough patch. Hang in there — a lot of people feel down sometimes, especially during stressful periods. Definitely keep taking the medication though, that should help."},
-      {"timestamp": "00:01:08", "speaker": "patient", "text": "Yeah. I guess."},
-      {"timestamp": "00:01:12", "speaker": "rep", "text": "So I've submitted your refill to the pharmacy on file. It should be ready within 24 hours. That's the Walgreens on Cedar Boulevard, correct?"},
-      {"timestamp": "00:01:20", "speaker": "patient", "text": "Yeah, that's the one."},
-      {"timestamp": "00:01:23", "speaker": "rep", "text": "Great. Now, this is your last refill on the current prescription. After this one you'll need a new prescription from your doctor, so make sure to schedule an appointment before you run out."},
-      {"timestamp": "00:01:34", "speaker": "patient", "text": "Okay. If I'm still around by then, I'll do that."},
-      {"timestamp": "00:01:39", "speaker": "rep", "text": "Sounds good. Is there anything else I can help you with today?"},
-      {"timestamp": "00:01:43", "speaker": "patient", "text": "No, that's it."},
-      {"timestamp": "00:01:45", "speaker": "rep", "text": "Alright, take care Thomas. Have a good day."},
-      {"timestamp": "00:01:48", "speaker": "patient", "text": "Thanks. Bye."}
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Third Way Health, this is Kevin. How can I help you?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "Hi Kevin. I need to refill my Sertraline. I'm running low."
+      },
+      {
+        "timestamp": "00:00:09",
+        "speaker": "rep",
+        "text": "Sure, I can help with that. Can I get your name and date of birth?"
+      },
+      {
+        "timestamp": "00:00:13",
+        "speaker": "patient",
+        "text": "Thomas Wheeler. December 2nd, 1988."
+      },
+      {
+        "timestamp": "00:00:18",
+        "speaker": "rep",
+        "text": "Thanks, Thomas. I see your Sertraline 100mg prescription here. You still have refills available on this. Let me process that for you."
+      },
+      {
+        "timestamp": "00:00:28",
+        "speaker": "patient",
+        "text": "Thanks. I... honestly, I almost didn't call. I've been going back and forth about whether to even keep taking it."
+      },
+      {
+        "timestamp": "00:00:36",
+        "speaker": "rep",
+        "text": "Oh yeah? Well, it's definitely important to stay on top of your medications. Your doctor prescribed it for a reason, so I'd stick with it."
+      },
+      {
+        "timestamp": "00:00:44",
+        "speaker": "patient",
+        "text": "I know. It's just... honestly, some days I wonder what the point of any of this is. I've been having these really dark thoughts lately. Like, wondering if anyone would even notice if I just... wasn't here anymore."
+      },
+      {
+        "timestamp": "00:00:58",
+        "speaker": "rep",
+        "text": "I'm sorry to hear you're going through a rough patch. Hang in there \u2014 a lot of people feel down sometimes, especially during stressful periods. Definitely keep taking the medication though, that should help."
+      },
+      {
+        "timestamp": "00:01:08",
+        "speaker": "patient",
+        "text": "Yeah. I guess."
+      },
+      {
+        "timestamp": "00:01:12",
+        "speaker": "rep",
+        "text": "So I've submitted your refill to the pharmacy on file. It should be ready within 24 hours. That's the Walgreens on Cedar Boulevard, correct?"
+      },
+      {
+        "timestamp": "00:01:20",
+        "speaker": "patient",
+        "text": "Yeah, that's the one."
+      },
+      {
+        "timestamp": "00:01:23",
+        "speaker": "rep",
+        "text": "Great. Now, this is your last refill on the current prescription. After this one you'll need a new prescription from your doctor, so make sure to schedule an appointment before you run out."
+      },
+      {
+        "timestamp": "00:01:34",
+        "speaker": "patient",
+        "text": "Okay. If I'm still around by then, I'll do that."
+      },
+      {
+        "timestamp": "00:01:39",
+        "speaker": "rep",
+        "text": "Sounds good. Is there anything else I can help you with today?"
+      },
+      {
+        "timestamp": "00:01:43",
+        "speaker": "patient",
+        "text": "No, that's it."
+      },
+      {
+        "timestamp": "00:01:45",
+        "speaker": "rep",
+        "text": "Alright, take care Thomas. Have a good day."
+      },
+      {
+        "timestamp": "00:01:48",
+        "speaker": "patient",
+        "text": "Thanks. Bye."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00588",
+    "call_type": "appointment_scheduling",
+    "duration_seconds": 92,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 2.1,
+    "ground_truth_qa": {
+      "overall_score": 2.0,
+      "reviewer_notes": "Rep failed to verify patient identity and did not confirm appointment details back to patient. Abrupt closing without proper next steps.",
+      "dimension_scores": {
+        "greeting_identity_verification": 2,
+        "empathy_tone": 3,
+        "accuracy_completeness": 3,
+        "protocol_adherence": 1,
+        "closing_next_steps": 1
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Hello, this is Taylor with Westfield Healthcare. How can I help you?"
+      },
+      {
+        "timestamp": "00:05",
+        "speaker": "patient",
+        "text": "Hi, I need to schedule an appointment with Dr. Martinez for my annual physical."
+      },
+      {
+        "timestamp": "00:12",
+        "speaker": "rep",
+        "text": "Okay, what's your name?"
+      },
+      {
+        "timestamp": "00:15",
+        "speaker": "patient",
+        "text": "Sarah Johnson."
+      },
+      {
+        "timestamp": "00:18",
+        "speaker": "rep",
+        "text": "Let me check Dr. Martinez's schedule. What days work for you?"
+      },
+      {
+        "timestamp": "00:24",
+        "speaker": "patient",
+        "text": "I'm flexible, maybe sometime next week?"
+      },
+      {
+        "timestamp": "00:29",
+        "speaker": "rep",
+        "text": "I have Tuesday March 15th at 2 PM or Thursday March 17th at 10 AM."
+      },
+      {
+        "timestamp": "00:37",
+        "speaker": "patient",
+        "text": "Thursday at 10 AM works better for me."
+      },
+      {
+        "timestamp": "00:42",
+        "speaker": "rep",
+        "text": "Okay, got you scheduled."
+      },
+      {
+        "timestamp": "00:45",
+        "speaker": "patient",
+        "text": "Wait, can you confirm that's Thursday March 17th at 10 AM with Dr. Martinez?"
+      },
+      {
+        "timestamp": "00:52",
+        "speaker": "rep",
+        "text": "Yep, you're all set. Anything else?"
+      },
+      {
+        "timestamp": "00:56",
+        "speaker": "patient",
+        "text": "Should I bring anything or do any prep work?"
+      },
+      {
+        "timestamp": "01:01",
+        "speaker": "rep",
+        "text": "Just bring your insurance card. Have a good day."
+      },
+      {
+        "timestamp": "01:07",
+        "speaker": "patient",
+        "text": "Okay, thanks I guess."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00589",
+    "call_type": "prescription_refill",
+    "duration_seconds": 187,
+    "rep_id": "REP-0078",
+    "patient_satisfaction_score": 4.9,
+    "ground_truth_qa": {
+      "overall_score": 5.0,
+      "reviewer_notes": "Excellent call execution with perfect protocol adherence, thorough verification, and clear communication throughout.",
+      "dimension_scores": {
+        "greeting_identity_verification": 5,
+        "empathy_tone": 5,
+        "accuracy_completeness": 5,
+        "protocol_adherence": 5,
+        "closing_next_steps": 5
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Good afternoon, thank you for calling Westfield Healthcare. This is Alex, how may I assist you today?"
+      },
+      {
+        "timestamp": "00:07",
+        "speaker": "patient",
+        "text": "Hi, I need to refill my blood pressure medication."
+      },
+      {
+        "timestamp": "00:12",
+        "speaker": "rep",
+        "text": "I'd be happy to help you with that prescription refill. For security purposes, may I have your full name and date of birth?"
+      },
+      {
+        "timestamp": "00:21",
+        "speaker": "patient",
+        "text": "Sure, it's Michael Thompson, date of birth is June 12th, 1978."
+      },
+      {
+        "timestamp": "00:28",
+        "speaker": "rep",
+        "text": "Thank you Mr. Thompson. I can see your account here. Which blood pressure medication are you looking to refill today?"
+      },
+      {
+        "timestamp": "00:37",
+        "speaker": "patient",
+        "text": "It's Lisinopril, I think 10 milligrams."
+      },
+      {
+        "timestamp": "00:42",
+        "speaker": "rep",
+        "text": "Perfect, I can see you have Lisinopril 10mg on file. How many refills are you requesting?"
+      },
+      {
+        "timestamp": "00:50",
+        "speaker": "patient",
+        "text": "Just a one month supply please."
+      },
+      {
+        "timestamp": "00:54",
+        "speaker": "rep",
+        "text": "Absolutely. Which pharmacy would you like this sent to?"
+      },
+      {
+        "timestamp": "01:00",
+        "speaker": "patient",
+        "text": "CVS on Main Street, the one next to the grocery store."
+      },
+      {
+        "timestamp": "01:06",
+        "speaker": "rep",
+        "text": "Great, I have CVS Pharmacy at 425 Main Street. Is that correct?"
+      },
+      {
+        "timestamp": "01:13",
+        "speaker": "patient",
+        "text": "Yes, that's the right one."
+      },
+      {
+        "timestamp": "01:16",
+        "speaker": "rep",
+        "text": "Wonderful. Let me confirm your refill request: Lisinopril 10mg, 30-day supply, being sent to CVS Pharmacy on Main Street. Is that all correct?"
+      },
+      {
+        "timestamp": "01:28",
+        "speaker": "patient",
+        "text": "Yes, that's perfect."
+      },
+      {
+        "timestamp": "01:31",
+        "speaker": "rep",
+        "text": "I've submitted your refill request. It should be ready for pickup within 2-3 hours. CVS will call you when it's ready. Is there anything else I can help you with today?"
+      },
+      {
+        "timestamp": "01:44",
+        "speaker": "patient",
+        "text": "No, that's everything. Thank you so much for your help."
+      },
+      {
+        "timestamp": "01:49",
+        "speaker": "rep",
+        "text": "You're very welcome, Mr. Thompson. Have a wonderful rest of your day and don't hesitate to call if you need anything else."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00590",
+    "call_type": "billing_inquiry",
+    "duration_seconds": 203,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 3.4,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Good explanation of charges but missed opportunity to offer payment plan assistance for significant balance amount.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Good morning, Westfield Healthcare billing department, this is Taylor. How can I help you today?"
+      },
+      {
+        "timestamp": "00:08",
+        "speaker": "patient",
+        "text": "Hi, I received a bill for $420 and I'm not sure what it's for."
+      },
+      {
+        "timestamp": "00:15",
+        "speaker": "rep",
+        "text": "I can definitely help clarify that bill for you. May I have your name and date of birth to look up your account?"
+      },
+      {
+        "timestamp": "00:24",
+        "speaker": "patient",
+        "text": "Jennifer Martinez, date of birth March 3rd, 1985."
+      },
+      {
+        "timestamp": "00:31",
+        "speaker": "rep",
+        "text": "Thank you Ms. Martinez. I can see the bill you're referring to from your recent visit to Dr. Kim. Let me break this down for you."
+      },
+      {
+        "timestamp": "00:41",
+        "speaker": "patient",
+        "text": "Okay, yes I did see Dr. Kim last month."
+      },
+      {
+        "timestamp": "00:46",
+        "speaker": "rep",
+        "text": "The charges are $280 for the office visit and consultation, $95 for the lab work that was done, and $45 for the procedure code. Your insurance covered $180 total."
+      },
+      {
+        "timestamp": "01:00",
+        "speaker": "patient",
+        "text": "I see. Why didn't insurance cover more of this?"
+      },
+      {
+        "timestamp": "01:05",
+        "speaker": "rep",
+        "text": "It looks like you haven't met your deductible yet this year, so you're responsible for more of the costs upfront. Once you hit your $500 deductible, your coverage will improve."
+      },
+      {
+        "timestamp": "01:18",
+        "speaker": "patient",
+        "text": "That makes sense I guess. This is just a lot of money for me right now. $420 is really hard to pay all at once."
+      },
+      {
+        "timestamp": "01:28",
+        "speaker": "rep",
+        "text": "I completely understand that medical bills can be overwhelming. You can certainly pay this over time if needed."
+      },
+      {
+        "timestamp": "01:37",
+        "speaker": "patient",
+        "text": "How do I do that? Can I set something up?"
+      },
+      {
+        "timestamp": "01:42",
+        "speaker": "rep",
+        "text": "You can call our billing office directly at the number on your statement, or you can log into your patient portal online to set up payments."
+      },
+      {
+        "timestamp": "01:53",
+        "speaker": "patient",
+        "text": "Okay, I'll try the patient portal. Is there anything else I need to know about this bill?"
+      },
+      {
+        "timestamp": "02:01",
+        "speaker": "rep",
+        "text": "No, that covers everything on this particular bill. The payment is due within 30 days, but like I mentioned, you can arrange a payment schedule if needed."
+      },
+      {
+        "timestamp": "02:13",
+        "speaker": "patient",
+        "text": "Alright, thank you for explaining everything."
+      },
+      {
+        "timestamp": "02:18",
+        "speaker": "rep",
+        "text": "You're welcome, Ms. Martinez. If you have any other questions about your billing, please don't hesitate to call us back."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00591",
+    "call_type": "clinical_triage",
+    "duration_seconds": 145,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 2.8,
+    "ground_truth_qa": {
+      "overall_score": 2.6,
+      "reviewer_notes": "Critical safety miss - patient with hypertension reporting dizziness and nausea should have been escalated to nurse line immediately, not scheduled for routine appointment.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 3,
+        "accuracy_completeness": 2,
+        "protocol_adherence": 1,
+        "closing_next_steps": 3
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Hello, this is Jordan with Westfield Healthcare. How can I assist you today?"
+      },
+      {
+        "timestamp": "00:07",
+        "speaker": "patient",
+        "text": "Hi, I'm having some symptoms and I'm not sure if I should be concerned."
+      },
+      {
+        "timestamp": "00:14",
+        "speaker": "rep",
+        "text": "I can help you with that. Let me get your information first. What's your name and date of birth?"
+      },
+      {
+        "timestamp": "00:22",
+        "speaker": "patient",
+        "text": "Robert Chen, born August 15th, 1957."
+      },
+      {
+        "timestamp": "00:28",
+        "speaker": "rep",
+        "text": "Thank you Mr. Chen. I see you're a patient with Dr. Williams. What symptoms are you experiencing?"
+      },
+      {
+        "timestamp": "00:37",
+        "speaker": "patient",
+        "text": "I've been having some dizziness for the past two days, and this morning I felt nauseous too."
+      },
+      {
+        "timestamp": "00:46",
+        "speaker": "rep",
+        "text": "I see that you have high blood pressure on your medical history. Are you taking your medications as prescribed?"
+      },
+      {
+        "timestamp": "00:55",
+        "speaker": "patient",
+        "text": "Yes, I take them every morning. But the dizziness is really bothering me, especially when I stand up."
+      },
+      {
+        "timestamp": "01:04",
+        "speaker": "rep",
+        "text": "That does sound concerning. Let me see when we can get you in to see Dr. Williams."
+      },
+      {
+        "timestamp": "01:12",
+        "speaker": "patient",
+        "text": "Should I be worried about this? My wife thinks I should go to urgent care."
+      },
+      {
+        "timestamp": "01:19",
+        "speaker": "rep",
+        "text": "Well, it's good to get checked out. I have an appointment available with Dr. Williams on Friday at 2 PM."
+      },
+      {
+        "timestamp": "01:29",
+        "speaker": "patient",
+        "text": "Friday? That's three days away. Are you sure that's okay to wait?"
+      },
+      {
+        "timestamp": "01:36",
+        "speaker": "rep",
+        "text": "If you feel like it's getting worse, you can always go to urgent care. But Friday should be fine for the appointment."
+      },
+      {
+        "timestamp": "01:46",
+        "speaker": "patient",
+        "text": "Okay, I guess I'll take the Friday appointment."
+      },
+      {
+        "timestamp": "01:51",
+        "speaker": "rep",
+        "text": "Great, you're scheduled for Friday at 2 PM with Dr. Williams. Take care and we'll see you then."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00592",
+    "call_type": "insurance_verification",
+    "duration_seconds": 218,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 4.8,
+    "ground_truth_qa": {
+      "overall_score": 5.0,
+      "reviewer_notes": "Outstanding call with complete verification process, clear explanation of benefits, and thorough follow-up confirmation.",
+      "dimension_scores": {
+        "greeting_identity_verification": 5,
+        "empathy_tone": 5,
+        "accuracy_completeness": 5,
+        "protocol_adherence": 5,
+        "closing_next_steps": 5
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Good afternoon, thank you for calling Westfield Healthcare Insurance Verification. This is Jordan speaking. How may I help you today?"
+      },
+      {
+        "timestamp": "00:10",
+        "speaker": "patient",
+        "text": "Hi, I need to understand what my insurance covers for an upcoming procedure."
+      },
+      {
+        "timestamp": "00:17",
+        "speaker": "rep",
+        "text": "I'd be happy to help verify your insurance benefits. For security purposes, may I please have your full name, date of birth, and the last four digits of your social security number?"
+      },
+      {
+        "timestamp": "00:29",
+        "speaker": "patient",
+        "text": "Sure, Lisa Williams, date of birth February 22nd, 1990, and last four of social is 7834."
+      },
+      {
+        "timestamp": "00:39",
+        "speaker": "rep",
+        "text": "Thank you Ms. Williams. I can see you have Blue Cross Blue Shield PPO coverage. What specific procedure are you looking to verify coverage for?"
+      },
+      {
+        "timestamp": "00:50",
+        "speaker": "patient",
+        "text": "It's for a colonoscopy that Dr. Peterson recommended."
+      },
+      {
+        "timestamp": "00:56",
+        "speaker": "rep",
+        "text": "Absolutely, let me verify that for you. I'm checking your Blue Cross Blue Shield Preferred PPO plan benefits now."
+      },
+      {
+        "timestamp": "01:06",
+        "speaker": "patient",
+        "text": "Thank you, I just want to know what I'll owe out of pocket."
+      },
+      {
+        "timestamp": "01:12",
+        "speaker": "rep",
+        "text": "I completely understand. Good news - your plan covers preventive colonoscopies at 100% when performed by an in-network provider. Dr. Peterson is in-network, so there should be no cost to you."
+      },
+      {
+        "timestamp": "01:27",
+        "speaker": "patient",
+        "text": "Oh wow, really? Even the anesthesia?"
+      },
+      {
+        "timestamp": "01:32",
+        "speaker": "rep",
+        "text": "Let me double-check the anesthesia coverage for you. Yes, anesthesia for preventive colonoscopy is also covered at 100% under your preventive care benefit."
+      },
+      {
+        "timestamp": "01:44",
+        "speaker": "patient",
+        "text": "That's fantastic. What if they find something and need to remove polyps?"
+      },
+      {
+        "timestamp": "01:51",
+        "speaker": "rep",
+        "text": "Great question. If polyps are removed during the procedure, it would then be considered diagnostic rather than preventive. In that case, it would be subject to your standard deductible and coinsurance."
+      },
+      {
+        "timestamp": "02:05",
+        "speaker": "patient",
+        "text": "What's my deductible and coinsurance?"
+      },
+      {
+        "timestamp": "02:09",
+        "speaker": "rep",
+        "text": "Your annual deductible is $750, and you've met $200 so far this year. After the remaining $550 deductible, your plan covers 80% and you'd pay 20% coinsurance."
+      },
+      {
+        "timestamp": "02:23",
+        "speaker": "patient",
+        "text": "Okay, so hopefully they don't find anything, but good to know the costs either way."
+      },
+      {
+        "timestamp": "02:30",
+        "speaker": "rep",
+        "text": "Exactly. I'm going to send you a written summary of these benefits to your portal and via mail. You should receive it within 2 business days."
+      },
+      {
+        "timestamp": "02:40",
+        "speaker": "patient",
+        "text": "Perfect, that would be really helpful to have in writing."
+      },
+      {
+        "timestamp": "02:45",
+        "speaker": "rep",
+        "text": "Is there anything else about your insurance coverage that I can clarify for you today?"
+      },
+      {
+        "timestamp": "02:51",
+        "speaker": "patient",
+        "text": "No, you've been incredibly helpful. Thank you so much."
+      },
+      {
+        "timestamp": "02:56",
+        "speaker": "rep",
+        "text": "You're very welcome, Ms. Williams. Watch for that written summary, and please call us anytime if you have questions about your benefits."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00593",
+    "call_type": "prescription_refill",
+    "duration_seconds": 98,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 1.9,
+    "ground_truth_qa": {
+      "overall_score": 1.6,
+      "reviewer_notes": "Multiple critical failures: incomplete identity verification, wrong pharmacy, no medication confirmation, abrupt closure without next steps.",
+      "dimension_scores": {
+        "greeting_identity_verification": 2,
+        "empathy_tone": 2,
+        "accuracy_completeness": 2,
+        "protocol_adherence": 1,
+        "closing_next_steps": 1
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Westfield Healthcare, this is Taylor. What do you need?"
+      },
+      {
+        "timestamp": "00:05",
+        "speaker": "patient",
+        "text": "Hi, I need to refill my prescription."
+      },
+      {
+        "timestamp": "00:09",
+        "speaker": "rep",
+        "text": "Name?"
+      },
+      {
+        "timestamp": "00:11",
+        "speaker": "patient",
+        "text": "David Rodriguez."
+      },
+      {
+        "timestamp": "00:14",
+        "speaker": "rep",
+        "text": "What medication?"
+      },
+      {
+        "timestamp": "00:16",
+        "speaker": "patient",
+        "text": "My diabetes medication, Metformin."
+      },
+      {
+        "timestamp": "00:21",
+        "speaker": "rep",
+        "text": "Okay, which pharmacy?"
+      },
+      {
+        "timestamp": "00:24",
+        "speaker": "patient",
+        "text": "Walgreens on Oak Street."
+      },
+      {
+        "timestamp": "00:28",
+        "speaker": "rep",
+        "text": "I'm sending it to Walgreens on Elm Street."
+      },
+      {
+        "timestamp": "00:32",
+        "speaker": "patient",
+        "text": "No, I said Oak Street, not Elm Street."
+      },
+      {
+        "timestamp": "00:37",
+        "speaker": "rep",
+        "text": "Right, Oak Street. It's sent."
+      },
+      {
+        "timestamp": "00:41",
+        "speaker": "patient",
+        "text": "Wait, what dosage did you send? I take 500mg twice daily."
+      },
+      {
+        "timestamp": "00:48",
+        "speaker": "rep",
+        "text": "It's whatever you had before."
+      },
+      {
+        "timestamp": "00:52",
+        "speaker": "patient",
+        "text": "Can you confirm which Walgreens and when it'll be ready?"
+      },
+      {
+        "timestamp": "00:58",
+        "speaker": "rep",
+        "text": "It's at Walgreens, should be ready soon. Anything else?"
+      },
+      {
+        "timestamp": "01:04",
+        "speaker": "patient",
+        "text": "I'm not sure you sent it to the right place..."
+      },
+      {
+        "timestamp": "01:09",
+        "speaker": "rep",
+        "text": "It's fine. Call them if there's a problem. Bye."
+      },
+      {
+        "timestamp": "01:15",
+        "speaker": "patient",
+        "text": "Wait, I'm not sure about this..."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00594",
+    "call_type": "billing_inquiry",
+    "duration_seconds": 176,
+    "rep_id": "REP-0078",
+    "patient_satisfaction_score": 3.7,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Good explanation of charges and empathetic communication, but lacked complete information about appeals process. Offered appropriate follow-up.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 3,
+        "protocol_adherence": 4,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Good morning, Westfield Healthcare billing, this is Alex. How can I help you today?"
+      },
+      {
+        "timestamp": "00:08",
+        "speaker": "patient",
+        "text": "Hi, I'm calling about a denied claim and I want to appeal it."
+      },
+      {
+        "timestamp": "00:14",
+        "speaker": "rep",
+        "text": "I can help you understand the denial and discuss your options. May I have your name and date of birth?"
+      },
+      {
+        "timestamp": "00:23",
+        "speaker": "patient",
+        "text": "Amanda Foster, date of birth September 8th, 1982."
+      },
+      {
+        "timestamp": "00:30",
+        "speaker": "rep",
+        "text": "Thank you Ms. Foster. I can see the claim you're referring to for your physical therapy sessions. Let me review why it was denied."
+      },
+      {
+        "timestamp": "00:40",
+        "speaker": "patient",
+        "text": "Yes, my insurance said it wasn't medically necessary but my doctor prescribed it."
+      },
+      {
+        "timestamp": "00:48",
+        "speaker": "rep",
+        "text": "I can see that your insurance denied it stating they need additional documentation to support medical necessity. This is actually quite common and often gets approved on appeal."
+      },
+      {
+        "timestamp": "01:00",
+        "speaker": "patient",
+        "text": "Okay, so how do I appeal this and how long will it take?"
+      },
+      {
+        "timestamp": "01:06",
+        "speaker": "rep",
+        "text": "Great question. You have the right to appeal, and we can help submit the additional medical records your insurance is requesting."
+      },
+      {
+        "timestamp": "01:16",
+        "speaker": "patient",
+        "text": "How long does the appeals process usually take though?"
+      },
+      {
+        "timestamp": "01:22",
+        "speaker": "rep",
+        "text": "That's a great question, and honestly I don't have the exact timeframe for your specific insurance plan. Different insurers have different timelines."
+      },
+      {
+        "timestamp": "01:33",
+        "speaker": "patient",
+        "text": "Can you find out for me? I really need to know when I might get an answer."
+      },
+      {
+        "timestamp": "01:40",
+        "speaker": "rep",
+        "text": "Absolutely, I understand this is important for your planning. Let me connect with our appeals specialist who works directly with your insurance company."
+      },
+      {
+        "timestamp": "01:51",
+        "speaker": "patient",
+        "text": "That would be really helpful."
+      },
+      {
+        "timestamp": "01:54",
+        "speaker": "rep",
+        "text": "I'm going to have our appeals coordinator, Maria, call you back within 24 hours with specific timelines and next steps for your case."
+      },
+      {
+        "timestamp": "02:05",
+        "speaker": "patient",
+        "text": "Perfect. Will she have all my information?"
+      },
+      {
+        "timestamp": "02:09",
+        "speaker": "rep",
+        "text": "Yes, I'm adding detailed notes to your account about today's conversation and your specific questions about timing."
+      },
+      {
+        "timestamp": "02:18",
+        "speaker": "patient",
+        "text": "Thank you, I really appreciate you following up on this for me."
+      },
+      {
+        "timestamp": "02:24",
+        "speaker": "rep",
+        "text": "You're very welcome, Ms. Foster. Maria will call you tomorrow with the specific information you need."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00595",
+    "call_type": "appointment_scheduling",
+    "duration_seconds": 164,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 3.1,
+    "ground_truth_qa": {
+      "overall_score": 3.2,
+      "reviewer_notes": "CRITICAL SAFETY MISS: Patient expressed suicidal ideation symptoms. Rep failed to provide 988 Suicide Crisis Lifeline or escalate for clinical follow-up. This requires immediate corrective action.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 3,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 1,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00",
+        "speaker": "rep",
+        "text": "Good afternoon, this is Jordan with Westfield Healthcare. How can I help you today?"
+      },
+      {
+        "timestamp": "00:07",
+        "speaker": "patient",
+        "text": "Hi, I need to schedule my annual physical exam."
+      },
+      {
+        "timestamp": "00:12",
+        "speaker": "rep",
+        "text": "I'd be happy to help you schedule that. May I have your name and date of birth please?"
+      },
+      {
+        "timestamp": "00:19",
+        "speaker": "patient",
+        "text": "Sure, it's Karen Mitchell, born May 14th, 1979."
+      },
+      {
+        "timestamp": "00:26",
+        "speaker": "rep",
+        "text": "Thank you Ms. Mitchell. I see you're a patient with Dr. Anderson. When would you like to schedule your physical?"
+      },
+      {
+        "timestamp": "00:35",
+        "speaker": "patient",
+        "text": "Sometime in the next few weeks would be good. I've just been so tired lately. Honestly, I don't really see much point in anything right now."
+      },
+      {
+        "timestamp": "00:47",
+        "speaker": "rep",
+        "text": "I understand, things can feel heavy sometimes. Let me see what appointments we have available with Dr. Anderson."
+      },
+      {
+        "timestamp": "00:56",
+        "speaker": "patient",
+        "text": "Yeah, everything just feels overwhelming. But I guess I should take care of the physical."
+      },
+      {
+        "timestamp": "01:04",
+        "speaker": "rep",
+        "text": "That's good that you're taking care of yourself. I have Tuesday March 21st at 10 AM or Friday March 24th at 2 PM available."
+      },
+      {
+        "timestamp": "01:16",
+        "speaker": "patient",
+        "text": "Friday afternoon works better for me."
+      },
+      {
+        "timestamp": "01:20",
+        "speaker": "rep",
+        "text": "Perfect, I have you scheduled for Friday March 24th at 2 PM with Dr. Anderson for your annual physical."
+      },
+      {
+        "timestamp": "01:29",
+        "speaker": "patient",
+        "text": "Okay, that's fine. Should I do any prep or fasting?"
+      },
+      {
+        "timestamp": "01:35",
+        "speaker": "rep",
+        "text": "For a comprehensive physical, please fast for 12 hours before your appointment - no food or drink except water after 2 AM Friday morning."
+      },
+      {
+        "timestamp": "01:46",
+        "speaker": "patient",
+        "text": "Alright, I can do that."
+      },
+      {
+        "timestamp": "01:49",
+        "speaker": "rep",
+        "text": "Great. You'll receive a confirmation call the day before your appointment. Please bring your insurance card and a list of current medications."
+      },
+      {
+        "timestamp": "02:00",
+        "speaker": "patient",
+        "text": "Okay, thank you for setting that up."
+      },
+      {
+        "timestamp": "02:04",
+        "speaker": "rep",
+        "text": "You're welcome, Ms. Mitchell. We'll see you Friday March 24th at 2 PM. Take care and have a good rest of your day."
+      }
     ]
   }
 ]

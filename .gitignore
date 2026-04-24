@@ -27,6 +27,9 @@ ENV/
 *.sqlite
 *.sqlite3
 
+# Transcript data — contains realistic patient PII, do not commit
+data/seed_transcripts.json
+
 # OS
 .DS_Store
 Thumbs.db
@@ -36,3 +39,7 @@ Thumbs.db
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+./claude/
+./claude-flow/
