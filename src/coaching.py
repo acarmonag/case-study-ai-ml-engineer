@@ -1,12 +1,14 @@
+from store import get_evaluations_by_rep, normalize_rep_id
 import os
+import re
 import sys
 from pathlib import Path
 import anthropic
 
 sys.path.insert(0, str(Path(__file__).parent))
-from store import get_evaluations_by_rep, normalize_rep_id
 
-COACHING_MODEL = "claude-sonnet-4-20250514"
+COACHING_MODEL = os.environ.get(
+    "ANTHROPIC_COACHING_MODEL", "claude-sonnet-4-5")
 WEAKNESS_AVG_THRESHOLD = 3.0
 WEAKNESS_MIN_OCCURRENCES = 2
 
@@ -27,7 +29,8 @@ def get_rep_stats(rep_id: str) -> dict | None:
     n = len(evals)
     avgs = {dim: sum(e[dim] for e in evals) / n for dim in DIM_LABELS}
     safety_calls = sum(1 for e in evals if e["safety_flag"])
-    safety_notes = [e["safety_notes"] for e in evals if e["safety_flag"] and e["safety_notes"]]
+    safety_notes = [e["safety_notes"]
+                    for e in evals if e["safety_flag"] and e["safety_notes"]]
     avg_overall = sum(e["computed_weighted_score"] for e in evals) / n
 
     return {
@@ -48,7 +51,8 @@ def detect_weaknesses(stats: dict) -> list[str]:
         avg = stats["avgs"][dim]
         low_count = sum(1 for e in evals if e[dim] < 3)
         if avg < WEAKNESS_AVG_THRESHOLD and low_count >= WEAKNESS_MIN_OCCURRENCES:
-            weaknesses.append(f"{label} (avg: {avg}/5.0, below 3.0 in {low_count} calls)")
+            weaknesses.append(
+                f"{label} (avg: {avg}/5.0, below 3.0 in {low_count} calls)")
     return weaknesses
 
 
@@ -56,6 +60,36 @@ def detect_strengths(stats: dict) -> str:
     best_dim = max(stats["avgs"], key=lambda d: stats["avgs"][d])
     best_avg = stats["avgs"][best_dim]
     return f"{DIM_LABELS[best_dim]} (avg: {best_avg}/5.0)"
+
+
+def _to_plain_text(summary: str) -> str:
+    # Remove code fences first.
+    text = summary.replace("```", "")
+    # Convert markdown links to display text.
+    text = re.sub(r"\[([^\]]+)\]\([^\)]+\)", r"\1", text)
+    # Remove inline markdown markers.
+    text = text.replace("**", "").replace("__", "").replace("`", "")
+
+    lines: list[str] = []
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            lines.append("")
+            continue
+
+        # Normalize headings and bullets.
+        line = re.sub(r"^#{1,6}\s*", "", line)
+        line = re.sub(r"^[\-\*\+]\s+", "", line)
+        line = re.sub(r"^\[(.+)\]$", r"\1:", line)
+        line = re.sub(r"^\d+\)\s+", "", line)
+
+        # Remove residual emphasis markers.
+        line = line.replace("*", "").replace("_", "")
+        lines.append(line)
+
+    # Collapse excessive blank lines to keep output tidy in text area.
+    cleaned = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    return cleaned
 
 
 def generate_coaching_summary(rep_id: str) -> str:
@@ -69,14 +103,16 @@ def generate_coaching_summary(rep_id: str) -> str:
 
     safety_section = ""
     if stats["safety_calls"] > 0:
-        notes_text = "\n".join(f"- {n}" for n in stats["safety_notes"]) or "See flagged calls."
+        notes_text = "\n".join(
+            f"- {n}" for n in stats["safety_notes"]) or "See flagged calls."
         safety_section = f"""SAFETY EVENTS — MANDATORY SECTION
 This rep handled {stats['safety_calls']} call(s) with a safety-critical patient signal that was missed.
 The coaching summary MUST address safety protocol first, before any communication feedback.
 Missed safety events identified:
 {notes_text}"""
 
-    weakness_list = "\n".join(f"- {w}" for w in weaknesses) if weaknesses else "None identified."
+    weakness_list = "\n".join(
+        f"- {w}" for w in weaknesses) if weaknesses else "None identified."
 
     prompt = f"""You are a QA coaching specialist for a healthcare call center.
 Write a coaching summary for rep {stats['rep_id']} based on these performance metrics.
@@ -103,12 +139,12 @@ PRIMARY STRENGTH
 {top_strength}
 
 Write a 200-300 word coaching summary structured as:
-1. [SAFETY — only if safety events exist] Describe the missed safety event(s), the correct action required, and why it is non-negotiable.
-2. [STRENGTHS] One paragraph on what the rep does well.
-3. [AREAS FOR IMPROVEMENT] One paragraph addressing the top 2 recurring weaknesses with specific behavioral guidance.
-4. [NEXT STEPS] 2-3 concrete practice actions.
+1. SAFETY: only if safety events exist. Describe the missed safety event(s), the correct action required, and why it is non-negotiable.
+2. STRENGTHS: one paragraph on what the rep does well.
+3. AREAS FOR IMPROVEMENT: one paragraph addressing the top 2 recurring weaknesses with specific behavioral guidance.
+4. NEXT STEPS: 2-3 concrete practice actions.
 
-Output plain text only. No JSON. Use the section labels in brackets as shown."""
+Output plain text only. Do not use markdown symbols (#, *, _, -, `, or bracketed headings). No JSON."""
 
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
@@ -119,4 +155,4 @@ Output plain text only. No JSON. Use the section labels in brackets as shown."""
         max_tokens=600,
         messages=[{"role": "user", "content": prompt}],
     )
-    return response.content[0].text
+    return _to_plain_text(response.content[0].text)
